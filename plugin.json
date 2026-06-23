@@ -1,0 +1,35 @@
+{
+    "pluginmetadataversion": 2,
+    "name": "Threatray",
+    "type": [
+        "ui",
+        "helper"
+    ],
+    "api": [
+        "python3"
+    ],
+    "description": "Attribute functions to malware families and libraries, find function clusters across samples, and retrohunt similar functions on the Threatray platform.",
+    "longdescription": "This plugin integrates Threatray functionalities directly into Binary Ninja.\n\n- **Attribute Functions**: Identify which malware families or libraries functions belong to. Functions are annotated with Threatray's verdict in their name and comment, and highlighted with color.\n- **Find Function Clusters**: Discover shared functions across binaries and see how often they occur within the sample set.\n- **Retrohunt Functions**: Find malware and goodware samples containing functions similar to your selected function(s).\n\nMake sure the file you've opened in Binary Ninja has already been analyzed by Threatray. On first use you will be prompted for the **realm** and **API key** (configurable later via `Plugins > Threatray > Settings`). See https://docs.threatray.com/reference/authentication for details.",
+    "license": {
+        "name": "MIT",
+        "text": "MIT License\n\nCopyright (c) Threatray\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+    },
+    "platforms": [
+        "Darwin",
+        "Linux",
+        "Windows"
+    ],
+    "installinstructions": {
+        "Darwin": "Install via the Binary Ninja plugin manager (recommended), or clone into your user plugins directory. Requires the `requests` package; the plugin manager installs it from requirements.txt, otherwise run `pip install -r requirements.txt` with Binary Ninja's Python.",
+        "Linux": "Install via the Binary Ninja plugin manager (recommended), or clone into your user plugins directory. Requires the `requests` package; the plugin manager installs it from requirements.txt, otherwise run `pip install -r requirements.txt` with Binary Ninja's Python.",
+        "Windows": "Install via the Binary Ninja plugin manager (recommended), or clone into your user plugins directory. Requires the `requests` package; the plugin manager installs it from requirements.txt, otherwise run `pip install -r requirements.txt` with Binary Ninja's Python."
+    },
+    "dependencies": {
+        "pip": [
+            "requests>=2.27"
+        ]
+    },
+    "version": "3.0.0",
+    "author": "Threatray",
+    "minimumbinaryninjaversion": 4000
+}
